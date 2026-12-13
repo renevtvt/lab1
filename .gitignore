@@ -1,0 +1,33 @@
+# Variables de entorno y credenciales (API keys de Gemini, etc.)
+.env
+.env.*
+!.env.example
+*.json.key
+service-account*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# ADK: sesiones y artefactos locales
+.adk/
+*.db
+*.sqlite
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
